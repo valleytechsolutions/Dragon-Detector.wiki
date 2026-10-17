@@ -2,6 +2,8 @@
 
 Setup and reference guides for Dragon Detector firmware.
 
+- [Date and time setup](Clock-Setup): automatic post-flash verification, hardware RTC checks, Waveshare 1.75C correction and shutdown recovery.
+
 - [Spotpear clock setup](Spotpear-Clock-Setup): USB time sync, optional saved Wi-Fi recovery, UTC offsets, and power-loss behavior in firmware 0.13.9+.
 - [Web flasher and Studio](https://valleytechsolutions.github.io/Dragon-Detector/)
 - [Release downloads](https://github.com/valleytechsolutions/Dragon-Detector/releases)
