@@ -8,3 +8,5 @@ Setup and reference guides for Dragon Detector firmware.
 - [Web flasher and Studio](https://valleytechsolutions.github.io/Dragon-Detector/)
 - [Release downloads](https://github.com/valleytechsolutions/Dragon-Detector/releases)
 - [Hardware and feature documentation](https://github.com/valleytechsolutions/Dragon-Detector/tree/main/docs)
+
+- [Hackazillarex and m33k_t3ch](Runner-and-Cyber-Themes): bone radar, jumping T-rex and neon circuit watches, including Lite controls and device captures.
