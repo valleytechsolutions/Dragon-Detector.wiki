@@ -1,0 +1,8 @@
+# Dragon Detector
+
+Setup and reference guides for Dragon Detector firmware.
+
+- [Spotpear clock setup](Spotpear-Clock-Setup): USB time sync, optional saved Wi-Fi recovery, UTC offsets, and power-loss behavior in firmware 0.13.9+.
+- [Web flasher and Studio](https://valleytechsolutions.github.io/Dragon-Detector/)
+- [Release downloads](https://github.com/valleytechsolutions/Dragon-Detector/releases)
+- [Hardware and feature documentation](https://github.com/valleytechsolutions/Dragon-Detector/tree/main/docs)
