@@ -10,3 +10,6 @@ Setup and reference guides for Dragon Detector firmware.
 - [Hardware and feature documentation](https://github.com/valleytechsolutions/Dragon-Detector/tree/main/docs)
 
 - [Hackazillarex and m33k_t3ch](Runner-and-Cyber-Themes): bone radar, jumping T-rex and neon circuit watches, including Lite controls and device captures.
+
+- [Custom theme creator](Custom-Theme-Creator): one optional personal logo clock, radar and counter, created in a single web flasher tab.
+- [DZ_AZ](DZ-AZ): crow emblem, rotating feather radar and feather watch hands.
